@@ -21,7 +21,6 @@ A single-page portfolio site covering research, real-world impact, interests, an
 | File | Purpose |
 |------|---------|
 | `index.html` | The full portfolio site |
-| `Preston_I__Cosby_Resume.pdf` | Downloadable résumé (linked from the site) |
 
 ## Contact
 
